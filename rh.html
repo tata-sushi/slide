@@ -1291,6 +1291,16 @@ body.nav-autohide.nav-visible .nav {
 .ext-textlink { text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px; transition:color .2s ease; }
 a.ext-textlink { margin-top:auto; margin-bottom:auto; }   /* centraliza no espaço do slide */
 .ext-textlink:hover { color:var(--carbon); }
+/* Novos Benefícios — lista com pílulas de status */
+.benef-list { align-self:center; margin:auto 0; width:100%; max-width:clamp(560px, 80%, 920px); list-style:none; padding:0; display:flex; flex-direction:column; gap:clamp(6px, 1.2vh, 14px); }
+.benef-list li { display:flex; align-items:center; justify-content:space-between; gap:clamp(12px, 2vw, 28px); padding:clamp(8px, 1.6vh, 18px) 0; border-top:1px solid var(--border); }
+.benef-list li:first-child { border-top:none; }
+.benef-nome { font-family:"DM Sans",sans-serif; font-size:clamp(15px, 1.9vw, 25px); line-height:1.3; color:var(--t1); }
+.benef-nome strong { font-weight:700; }
+.benef-pill { flex:0 0 auto; font-family:"DM Mono",monospace; font-size:clamp(9px, 1vw, 12.5px); letter-spacing:.1em; text-transform:uppercase; font-weight:500; border-radius:20px; padding:.45em 1em; white-space:nowrap; }
+.benef-pill--novo { color:#3c7a1a; background:#eafad2; border:1px solid #c3e995; }
+.benef-pill--melhoria { color:#1f5f8f; background:#dceffb; border:1px solid #a6d4ee; }
+.benef-pill--aguardando { color:#8a5a00; background:#fff3d1; border:1px solid #f0cf7d; }
 /* Bloco de texto + link centralizado no slide (Checklist dos Banheiros) */
 .link-block { align-self:center; margin:auto 0; display:flex; flex-direction:column; align-items:center; gap:clamp(8px, 1.6vh, 18px); width:100%; text-align:center; }
 .link-block .efc-sub { margin:0; }
@@ -1831,7 +1841,7 @@ a.ext-textlink { margin-top:auto; margin-bottom:auto; }   /* centraliza no espa�
           <li data-goto="R&amp;S - Novos formatos de anúncio">R&amp;S - Novos formatos de anúncio</li>
           <li data-goto="R&amp;S - Cargos &amp; Salários">R&amp;S - Cargos &amp; Salários</li>
           <li data-goto="Saving RH/DP 2026">Saving RH/DP 2026</li>
-          <li data-goto="Avaliações e Feedback">Avaliações e Feedback</li>
+          <li data-goto="Novos Benefícios 2027">Novos Benefícios 2027</li>
           <li data-goto="TATÁ Plus 2.0 e Portal de Governança">TATÁ Plus 2.0 e Portal de Governança</li>
           <li data-goto="Checklist dos Banheiros">Checklist dos Banheiros</li>
           <li data-goto="Tecnologia e AI">Tecnologia e AI</li>
@@ -2143,11 +2153,28 @@ a.ext-textlink { margin-top:auto; margin-bottom:auto; }   /* centraliza no espa�
       </div>
     </section>
 
-    <!-- Slide 10 — Avaliações e Feedback -->
-    <section class="slide slide-light" aria-label="Slide 10 · Avaliações e Feedback">
+    <!-- Slide 10 — Novos Benefícios 2027 -->
+    <section class="slide slide-light" aria-label="Slide 10 · Novos Benefícios 2027">
       <div class="slide-inner">
-        <h2 class="slide-heading">Avaliações e <span class="accent">Feedback</span></h2>
-        <a class="efc-sub ext-textlink" href="https://slide.tatasushi.tech/avaliacoes-feedback.html" target="_blank" rel="noopener">slide.tatasushi.tech/avaliacoes-feedback.html</a>
+        <h2 class="slide-heading">Novos Benefícios <span class="accent">2027</span></h2>
+        <ul class="benef-list">
+          <li>
+            <span class="benef-nome">Plano de saúde <strong>Amil</strong> (com coparticipação)</span>
+            <span class="benef-pill benef-pill--melhoria">Melhoria</span>
+          </li>
+          <li>
+            <span class="benef-nome">Convênio Farmácia (Rede RD &middot; Drogasil)</span>
+            <span class="benef-pill benef-pill--novo">Novo</span>
+          </li>
+          <li>
+            <span class="benef-nome">Terapia online (4 sessões/mês via <strong>Conexa</strong>)</span>
+            <span class="benef-pill benef-pill--novo">Novo</span>
+          </li>
+          <li>
+            <span class="benef-nome">Plano Odontológico <strong>Amil</strong></span>
+            <span class="benef-pill benef-pill--aguardando">Aguardando</span>
+          </li>
+        </ul>
       </div>
     </section>
 
