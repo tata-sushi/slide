@@ -361,41 +361,33 @@
   /* =========================================================
      COMUNICADOS — retirada das cestas de Natal (uma página por unidade, com QR code)
      ========================================================= */
-  .comunicado .cestas{gap:20px;}
+  .comunicado .cestas{gap:22px;}
   .comunicado .cestas .titulo-com{font-size:96px;line-height:1;}
   .comunicado .cestas .lead{font-size:60px;}
-  .comunicado .cestas .fecho-c{font-size:58px;}
   /* período: mesmo cartão do horário */
   .comunicado .cestas .turno{width:100%;max-width:1180px;padding:26px 52px;gap:42px;}
   .comunicado .cestas .turno .ico{width:112px;height:112px;}
   .comunicado .cestas .turno .hora{font-size:64px;white-space:nowrap;}
-  /* meio: avisos à esquerda, QR code à direita */
-  .comunicado .cestas-meio{display:grid;grid-template-columns:1fr 480px;gap:28px;width:100%;max-width:1180px;}
-  .comunicado .cestas-info{display:flex;flex-direction:column;gap:28px;}
-  .comunicado .info-card{flex:1;display:flex;align-items:center;gap:30px;background:#fff;border:3px solid var(--verde);
-    border-radius:30px;padding:28px 36px;}
-  .comunicado .info-card .ico{flex:0 0 auto;width:104px;height:104px;color:var(--com-sub);}
-  .comunicado .info-card .ico svg,.comunicado .local .ico svg{width:100%;height:100%;display:block;}
-  .comunicado .info-card p{font-family:var(--fonte-texto);font-size:40px;line-height:1.28;color:var(--com-texto);text-align:left;}
+  /* avisos lado a lado e, abaixo, o QR code grande no centro */
+  .comunicado .cestas-meio{display:flex;flex-direction:column;align-items:center;gap:24px;width:100%;max-width:1180px;}
+  .comunicado .cestas-info{display:flex;gap:24px;width:100%;}
+  .comunicado .info-card{flex:1;display:flex;align-items:center;gap:26px;background:#fff;border:3px solid var(--verde);
+    border-radius:30px;padding:26px 30px;}
+  .comunicado .info-card .ico{flex:0 0 auto;width:92px;height:92px;color:var(--com-sub);}
+  .comunicado .info-card .ico svg{width:100%;height:100%;display:block;}
+  .comunicado .info-card p{font-family:var(--fonte-texto);font-size:38px;line-height:1.28;color:var(--com-texto);text-align:left;}
   .comunicado .info-card p b{font-weight:900;color:var(--com-sub);white-space:nowrap;}
   .comunicado .qr-box{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;
-    background:#fff;border:3px solid var(--verde);border-radius:30px;padding:24px;}
+    background:#fff;border:3px solid var(--verde);border-radius:30px;padding:26px 60px 22px;}
   /* área do QR: troque o <span class="qr-vazio"> por <img class="qr" src="img/qr-....png" alt="QR Code"> */
-  .comunicado .qr-slot{position:relative;width:420px;height:420px;flex:0 0 auto;}
+  .comunicado .qr-slot{position:relative;width:530px;height:530px;flex:0 0 auto;}
   .comunicado .qr-slot .cantos{position:absolute;inset:0;width:100%;height:100%;color:var(--verde);}
-  .comunicado .qr-slot .qr,.comunicado .qr-slot .qr-vazio{position:absolute;inset:30px;width:calc(100% - 60px);height:calc(100% - 60px);}
+  .comunicado .qr-slot .qr,.comunicado .qr-slot .qr-vazio{position:absolute;inset:36px;width:calc(100% - 72px);height:calc(100% - 72px);}
   .comunicado .qr-slot img.qr{object-fit:contain;display:block;image-rendering:pixelated;}
   .comunicado .qr-slot .qr-vazio{display:flex;align-items:center;justify-content:center;border:3px dashed rgba(76,175,82,.45);
     border-radius:12px;font-family:var(--fonte-texto);font-size:36px;font-weight:700;color:rgba(106,122,106,.55);}
-  .comunicado .qr-box .qr-txt{font-family:var(--fonte-texto);font-size:31px;font-weight:900;letter-spacing:2px;
+  .comunicado .qr-box .qr-txt{font-family:var(--fonte-texto);font-size:38px;font-weight:900;letter-spacing:3px;
     text-transform:uppercase;color:var(--com-sub);white-space:nowrap;}
-  /* local de retirada da unidade (faixa verde-escura) */
-  .comunicado .local{display:flex;align-items:center;gap:44px;width:100%;max-width:1180px;background:var(--com-sub);color:#fff;
-    border-radius:30px;padding:28px 56px;text-align:left;font-family:var(--fonte-texto);}
-  .comunicado .local .ico{flex:0 0 auto;width:124px;height:124px;color:#a5e2a8;}
-  .comunicado .local .pq{font-size:38px;font-weight:800;letter-spacing:6px;text-transform:uppercase;color:#a5e2a8;}
-  .comunicado .local .gr{font-size:80px;font-weight:900;line-height:1.05;margin-top:2px;}
-  .comunicado .local .det{font-size:40px;font-weight:500;line-height:1.28;margin-top:8px;}
 </style>
 </head>
 <body>
@@ -1248,11 +1240,11 @@
         <div class="cestas-info">
           <div class="info-card">
             <span class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="22" y="4" width="56" height="92" rx="11"/><path d="M42 84 h16"/><g fill="currentColor" stroke="none" font-family="DM Sans, Arial, sans-serif" font-weight="900" text-anchor="middle"><text x="50" y="44" font-size="16">TATÁ</text><text x="50" y="63" font-size="16">Plus</text></g></svg></span>
-            <p>Retirada individual com validação via <b>TATÁ Plus</b></p>
+            <p>Retirada individual com validação via <b>leitura do QR Code</b></p>
           </div>
           <div class="info-card">
             <span class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="50" cy="32" r="12"/><path d="M27 82 v-6 a23 23 0 0 1 46 0 v6"/><circle cx="19" cy="40" r="9"/><path d="M4 78 v-4 a16 16 0 0 1 21 -15"/><circle cx="81" cy="40" r="9"/><path d="M96 78 v-4 a16 16 0 0 0 -21 -15"/></svg></span>
-            <p>Necessário responder à confirmação de presença da confraternização</p>
+            <p>Necessário responder sobre a participação na confraternização</p>
           </div>
         </div>
         <div class="qr-box">
@@ -1264,15 +1256,6 @@
           <div class="qr-txt">Escaneie o QR Code</div>
         </div>
       </div>
-      <div class="local">
-        <span class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 94 C40 82 18 58 18 38 a32 32 0 0 1 64 0 C82 58 60 82 50 94 z"/><circle cx="50" cy="38" r="12"/></svg></span>
-        <div>
-          <div class="pq">Local de retirada</div>
-          <div class="gr">Itaim e Tatá House</div>
-          <div class="det">Retirada no escritório administrativo</div>
-        </div>
-      </div>
-      <p class="lead fecho-c">Estamos aguardando você!</p>
     </div>
   </div>
 </div>
@@ -1296,11 +1279,11 @@
         <div class="cestas-info">
           <div class="info-card">
             <span class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="22" y="4" width="56" height="92" rx="11"/><path d="M42 84 h16"/><g fill="currentColor" stroke="none" font-family="DM Sans, Arial, sans-serif" font-weight="900" text-anchor="middle"><text x="50" y="44" font-size="16">TATÁ</text><text x="50" y="63" font-size="16">Plus</text></g></svg></span>
-            <p>Retirada individual com validação via <b>TATÁ Plus</b></p>
+            <p>Retirada individual com validação via <b>leitura do QR Code</b></p>
           </div>
           <div class="info-card">
             <span class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="50" cy="32" r="12"/><path d="M27 82 v-6 a23 23 0 0 1 46 0 v6"/><circle cx="19" cy="40" r="9"/><path d="M4 78 v-4 a16 16 0 0 1 21 -15"/><circle cx="81" cy="40" r="9"/><path d="M96 78 v-4 a16 16 0 0 0 -21 -15"/></svg></span>
-            <p>Necessário responder à confirmação de presença da confraternização</p>
+            <p>Necessário responder sobre a participação na confraternização</p>
           </div>
         </div>
         <div class="qr-box">
@@ -1312,15 +1295,6 @@
           <div class="qr-txt">Escaneie o QR Code</div>
         </div>
       </div>
-      <div class="local">
-        <span class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 94 C40 82 18 58 18 38 a32 32 0 0 1 64 0 C82 58 60 82 50 94 z"/><circle cx="50" cy="38" r="12"/></svg></span>
-        <div>
-          <div class="pq">Local de retirada</div>
-          <div class="gr">Pinheiros</div>
-          <div class="det">Direto na unidade com os responsáveis<br>Ana ou Mateus</div>
-        </div>
-      </div>
-      <p class="lead fecho-c">Estamos aguardando você!</p>
     </div>
   </div>
 </div>
@@ -1344,11 +1318,11 @@
         <div class="cestas-info">
           <div class="info-card">
             <span class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="22" y="4" width="56" height="92" rx="11"/><path d="M42 84 h16"/><g fill="currentColor" stroke="none" font-family="DM Sans, Arial, sans-serif" font-weight="900" text-anchor="middle"><text x="50" y="44" font-size="16">TATÁ</text><text x="50" y="63" font-size="16">Plus</text></g></svg></span>
-            <p>Retirada individual com validação via <b>TATÁ Plus</b></p>
+            <p>Retirada individual com validação via <b>leitura do QR Code</b></p>
           </div>
           <div class="info-card">
             <span class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="50" cy="32" r="12"/><path d="M27 82 v-6 a23 23 0 0 1 46 0 v6"/><circle cx="19" cy="40" r="9"/><path d="M4 78 v-4 a16 16 0 0 1 21 -15"/><circle cx="81" cy="40" r="9"/><path d="M96 78 v-4 a16 16 0 0 0 -21 -15"/></svg></span>
-            <p>Necessário responder à confirmação de presença da confraternização</p>
+            <p>Necessário responder sobre a participação na confraternização</p>
           </div>
         </div>
         <div class="qr-box">
@@ -1360,15 +1334,6 @@
           <div class="qr-txt">Escaneie o QR Code</div>
         </div>
       </div>
-      <div class="local">
-        <span class="ico"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 94 C40 82 18 58 18 38 a32 32 0 0 1 64 0 C82 58 60 82 50 94 z"/><circle cx="50" cy="38" r="12"/></svg></span>
-        <div>
-          <div class="pq">Local de retirada</div>
-          <div class="gr">Poke</div>
-          <div class="det">Direto na unidade com as responsáveis<br>Sandra ou Vanusa</div>
-        </div>
-      </div>
-      <p class="lead fecho-c">Estamos aguardando você!</p>
     </div>
   </div>
 </div>
