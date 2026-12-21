@@ -388,6 +388,24 @@
     border-radius:12px;font-family:var(--fonte-texto);font-size:36px;font-weight:700;color:rgba(106,122,106,.55);}
   .comunicado .qr-box .qr-txt{font-family:var(--fonte-texto);font-size:38px;font-weight:900;letter-spacing:3px;
     text-transform:uppercase;color:var(--com-sub);white-space:nowrap;}
+
+  /* =========================================================
+     COMUNICADO — Wellhub: valores mensais por plano a partir de 2027
+     Tabela: cabeçalho verde + linhas zebradas; o plano sem custo fica destacado
+     ========================================================= */
+  .comunicado .wellhub{gap:24px;}
+  .comunicado .wellhub .titulo-com{font-size:132px;line-height:1;}
+  .comunicado .wellhub .lead{font-size:60px;}
+  .comunicado .tabela-planos{width:100%;max-width:1040px;border-collapse:separate;border-spacing:0;font-family:var(--fonte-texto);
+    border:3px solid var(--verde);border-radius:26px;overflow:hidden;background:#fff;margin-top:10px;}
+  .comunicado .tabela-planos th{background:var(--verde);color:#fff;font-size:34px;font-weight:800;letter-spacing:4px;
+    text-transform:uppercase;padding:22px 56px;text-align:left;}
+  .comunicado .tabela-planos td{font-size:48px;line-height:1.2;color:var(--com-sub);font-weight:800;padding:11px 56px;}
+  .comunicado .tabela-planos .val{text-align:right;white-space:nowrap;}
+  .comunicado .tabela-planos td.val{font-weight:900;color:var(--com-texto);font-variant-numeric:tabular-nums;}
+  .comunicado .tabela-planos tbody tr:nth-child(odd) td{background:rgba(76,175,82,.09);}
+  .comunicado .tabela-planos tr.gratis td{background:#dff3e1 !important;}
+  .comunicado .tabela-planos tr.gratis td.val{color:var(--verde);}
 </style>
 </head>
 <body>
@@ -1334,6 +1352,38 @@
           <div class="qr-txt">Escaneie o QR Code</div>
         </div>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- COMUNICADO 28 — Wellhub: novos valores mensais por plano a partir de 2027
+     Para alterar um valor, edite a linha <tr> do plano na tabela. -->
+<div class="pagina comunicado compacta">
+  <div class="logo-topo"><img src="img/logo-tata-sushi.png?v=1" alt="Tatá Sushi"></div>
+  <div class="corpo" style="padding-top:330px;">
+    <div class="bloco-c horario wellhub">
+      <div class="tarja">Comunicado</div>
+      <h2 class="titulo-com">Wellhub</h2>
+      <p class="lead">Novos valores a partir de 2027</p>
+      <table class="tabela-planos">
+        <thead>
+          <tr><th>Plano</th><th class="val">Valor mensal</th></tr>
+        </thead>
+        <tbody>
+          <tr class="gratis"><td>Digital</td><td class="val">Sem custo</td></tr>
+          <tr><td>Start</td><td class="val">R$ 23,88</td></tr>
+          <tr><td>Basic</td><td class="val">R$ 35,00</td></tr>
+          <tr><td>Basic+</td><td class="val">R$ 78,94</td></tr>
+          <tr><td>Silver</td><td class="val">R$ 122,94</td></tr>
+          <tr><td>Silver+</td><td class="val">R$ 172,94</td></tr>
+          <tr><td>Gold</td><td class="val">R$ 292,94</td></tr>
+          <tr><td>Gold+</td><td class="val">R$ 432,94</td></tr>
+          <tr><td>Platinum</td><td class="val">R$ 572,94</td></tr>
+          <tr><td>Diamond</td><td class="val">R$ 712,94</td></tr>
+          <tr><td>Diamond+</td><td class="val">R$ 812,94</td></tr>
+        </tbody>
+      </table>
+      <p class="rodape-nota">Fiquem atentos às orientações</p>
     </div>
   </div>
 </div>
