@@ -135,24 +135,25 @@
     background:#eef8f0;pointer-events:none;}
   .post.wellhub-q{background:#fff;}
   .comunicado.wellhub-q .logo-topo{top:62px;width:112px;}
-  .comunicado.wellhub-q .corpo{position:relative;z-index:1;padding:304px 92px 70px;justify-content:flex-start;}
+  .comunicado.wellhub-q .corpo{position:relative;z-index:1;padding:290px 84px 64px;justify-content:flex-start;}
   .comunicado .pilula{display:inline-block;background:var(--com-sub);color:#fff;font-family:var(--fonte-texto);
     font-weight:800;font-size:22px;letter-spacing:6px;text-transform:uppercase;padding:10px 30px;border-radius:999px;}
-  .comunicado .wellhub-q-tit{font-family:var(--fonte-texto);font-weight:900;color:var(--com-sub);
-    line-height:1;letter-spacing:-1px;font-size:76px;margin-top:22px;}
+  .comunicado .wellhub-q-tit{font-family:var(--fonte-texto);font-weight:1000;color:#103016;
+    line-height:.98;letter-spacing:-1.5px;font-size:88px;margin-top:20px;}
   .comunicado .wellhub-q-sub{font-family:var(--fonte-texto);font-weight:400;color:var(--com-sub);
     font-size:30px;line-height:1.2;margin-top:18px;}
   .comunicado .wellhub-q-dest{font-family:var(--fonte-texto);font-weight:800;color:var(--verde);
     font-size:34px;line-height:1.2;margin-top:4px;}
-  .comunicado .caixa-planos{display:grid;grid-template-columns:1fr 1fr;width:100%;margin-top:44px;
-    background:#d9efdd;border-radius:28px;padding:22px 0;}
+  .comunicado .caixa-planos{display:grid;grid-template-columns:1fr 1fr;gap:28px;width:100%;margin-top:36px;
+    }
   .comunicado .caixa-planos .col{display:flex;flex-direction:column;gap:6px;padding:0 34px;}
-  .comunicado .caixa-planos .col + .col{border-left:2px solid rgba(26,94,34,.35);}
+  .comunicado .caixa-planos .col{background:#f7fcf8;border:2px solid var(--verde);border-radius:24px;padding:18px 28px;}
   .comunicado .caixa-planos .pl{display:flex;justify-content:space-between;align-items:baseline;
     font-family:var(--fonte-texto);font-size:29px;line-height:1.3;}
   .comunicado .caixa-planos .nm{font-weight:500;color:var(--com-sub);}
   .comunicado .caixa-planos .vl{font-weight:800;color:var(--com-sub);white-space:nowrap;font-variant-numeric:tabular-nums;}
-  .comunicado .caixa-planos .pl.gratis .vl{color:var(--verde);}
+  .comunicado .caixa-planos .pl.gratis .vl{color:var(--com-sub);}
+  .comunicado .wellhub-q-rodape{font-family:var(--fonte-texto);font-size:25px;font-weight:500;color:var(--com-sub);margin-top:28px;}
 </style>
 </head>
 <body>
@@ -184,14 +185,13 @@
      Para alterar um valor, edite a linha <div class="pl"> correspondente (coluna esquerda: 6 planos; direita: 5). -->
 <div class="post comunicado wellhub-q">
   <div class="logo-topo">
-    <img src="img/logo-tata-sushi.png?v=1" alt="Tatá Sushi">
+    <img src="img/logo-tata-escuro.png?v=1" alt="Tatá Sushi">
   </div>
   <div class="corpo">
     <div class="bloco-c">
       <span class="pilula">Comunicado</span>
       <h1 class="wellhub-q-tit">Novos valores<br>Wellhub</h1>
-      <p class="wellhub-q-sub">Valor mensal de cada plano</p>
-      <p class="wellhub-q-dest">a partir de 2027</p>
+      <p class="wellhub-q-sub">Valor mensal de cada plano a partir de 2027</p>
       <div class="caixa-planos">
         <div class="col">
           <div class="pl gratis"><span class="nm">Digital</span><span class="vl">Sem custo</span></div>
@@ -209,6 +209,7 @@
           <div class="pl"><span class="nm">Diamond+</span><span class="vl">R$ 812,94</span></div>
         </div>
       </div>
+      <p class="wellhub-q-rodape">Em caso de dúvidas, fale com o seu gestor.</p>
     </div>
   </div>
 </div>
