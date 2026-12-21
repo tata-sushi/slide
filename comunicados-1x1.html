@@ -128,21 +128,31 @@
   .comunicado .fecho-evento{font-family:var(--fonte-texto);font-size:27px;line-height:1.35;color:var(--com-texto);
     margin-top:24px;max-width:760px;}
   .comunicado .fecho-evento b{font-weight:800;color:var(--com-sub);}
-  /* ---- Wellhub: valores por plano (tabela em 2 colunas para caber no quadrado) ---- */
-  .comunicado.wellhub-q .corpo{padding:362px 64px 40px;justify-content:flex-start;}
-  .comunicado .wellhub-q-tit{font-family:var(--fonte-texto);font-weight:1000;color:var(--verde);
-    text-transform:uppercase;letter-spacing:2px;line-height:1;font-size:78px;}
-  .comunicado .wellhub-q-lead{font-family:var(--fonte-texto);font-weight:800;color:var(--com-sub);
-    font-size:33px;line-height:1.15;margin-top:8px;}
-  .comunicado .planos{display:grid;grid-template-columns:1fr 1fr;gap:11px 22px;width:100%;margin-top:28px;}
-  .comunicado .plano{display:flex;justify-content:space-between;align-items:center;background:#fff;
-    border:2px solid #d9ecdd;border-radius:14px;padding:9px 22px;font-family:var(--fonte-texto);}
-  .comunicado .plano .nm{font-size:30px;font-weight:800;color:var(--com-sub);}
-  .comunicado .plano .vl{font-size:31px;font-weight:900;color:var(--com-texto);white-space:nowrap;font-variant-numeric:tabular-nums;}
-  .comunicado .plano.gratis{grid-column:1 / -1;justify-content:center;gap:28px;background:var(--verde);border-color:var(--verde);}
-  .comunicado .plano.gratis .nm,.comunicado .plano.gratis .vl{color:#fff;}
-  .comunicado .planos-nota{font-family:var(--fonte-texto);font-size:24px;font-weight:700;letter-spacing:3px;
-    text-transform:uppercase;color:var(--com-mute);margin-top:26px;}
+  /* ---- Wellhub: valores por plano — padrão "post de destaque"
+     (borda fina arredondada, pílula escura, título grande, caixa de base em duas colunas) ---- */
+  .post.wellhub-q{border:none;padding:0;background:transparent;}
+  .post.wellhub-q::before{content:"";position:absolute;inset:22px;border:3px solid var(--verde);border-radius:44px;
+    background:#eef8f0;pointer-events:none;}
+  .post.wellhub-q{background:#fff;}
+  .comunicado.wellhub-q .logo-topo{top:62px;width:112px;}
+  .comunicado.wellhub-q .corpo{position:relative;z-index:1;padding:304px 92px 70px;justify-content:flex-start;}
+  .comunicado .pilula{display:inline-block;background:var(--com-sub);color:#fff;font-family:var(--fonte-texto);
+    font-weight:800;font-size:22px;letter-spacing:6px;text-transform:uppercase;padding:10px 30px;border-radius:999px;}
+  .comunicado .wellhub-q-tit{font-family:var(--fonte-texto);font-weight:900;color:var(--com-sub);
+    line-height:1;letter-spacing:-1px;font-size:76px;margin-top:22px;}
+  .comunicado .wellhub-q-sub{font-family:var(--fonte-texto);font-weight:400;color:var(--com-sub);
+    font-size:30px;line-height:1.2;margin-top:18px;}
+  .comunicado .wellhub-q-dest{font-family:var(--fonte-texto);font-weight:800;color:var(--verde);
+    font-size:34px;line-height:1.2;margin-top:4px;}
+  .comunicado .caixa-planos{display:grid;grid-template-columns:1fr 1fr;width:100%;margin-top:44px;
+    background:#d9efdd;border-radius:28px;padding:22px 0;}
+  .comunicado .caixa-planos .col{display:flex;flex-direction:column;gap:6px;padding:0 34px;}
+  .comunicado .caixa-planos .col + .col{border-left:2px solid rgba(26,94,34,.35);}
+  .comunicado .caixa-planos .pl{display:flex;justify-content:space-between;align-items:baseline;
+    font-family:var(--fonte-texto);font-size:29px;line-height:1.3;}
+  .comunicado .caixa-planos .nm{font-weight:500;color:var(--com-sub);}
+  .comunicado .caixa-planos .vl{font-weight:800;color:var(--com-sub);white-space:nowrap;font-variant-numeric:tabular-nums;}
+  .comunicado .caixa-planos .pl.gratis .vl{color:var(--verde);}
 </style>
 </head>
 <body>
@@ -171,27 +181,33 @@
 -->
 
 <!-- COMUNICADO — Wellhub: valores mensais por plano a partir de 2027 (versão 1×1 do comunicado 28 A4)
-     Para alterar um valor, edite a linha <div class="plano"> correspondente. -->
+     Para alterar um valor, edite a linha <div class="pl"> correspondente (coluna esquerda: 6 planos; direita: 5). -->
 <div class="post comunicado wellhub-q">
   <div class="logo-topo">
     <img src="img/logo-tata-sushi.png?v=1" alt="Tatá Sushi">
   </div>
   <div class="corpo">
     <div class="bloco-c">
-      <h1 class="wellhub-q-tit">Wellhub</h1>
-      <p class="wellhub-q-lead">Valor mensal por plano a partir de 2027</p>
-      <div class="planos">
-        <div class="plano gratis"><span class="nm">Digital</span><span class="vl">Sem custo</span></div>
-        <div class="plano"><span class="nm">Start</span><span class="vl">R$ 23,88</span></div>
-        <div class="plano"><span class="nm">Basic</span><span class="vl">R$ 35,00</span></div>
-        <div class="plano"><span class="nm">Basic+</span><span class="vl">R$ 78,94</span></div>
-        <div class="plano"><span class="nm">Silver</span><span class="vl">R$ 122,94</span></div>
-        <div class="plano"><span class="nm">Silver+</span><span class="vl">R$ 172,94</span></div>
-        <div class="plano"><span class="nm">Gold</span><span class="vl">R$ 292,94</span></div>
-        <div class="plano"><span class="nm">Gold+</span><span class="vl">R$ 432,94</span></div>
-        <div class="plano"><span class="nm">Platinum</span><span class="vl">R$ 572,94</span></div>
-        <div class="plano"><span class="nm">Diamond</span><span class="vl">R$ 712,94</span></div>
-        <div class="plano"><span class="nm">Diamond+</span><span class="vl">R$ 812,94</span></div>
+      <span class="pilula">Comunicado</span>
+      <h1 class="wellhub-q-tit">Novos valores<br>Wellhub</h1>
+      <p class="wellhub-q-sub">Valor mensal de cada plano</p>
+      <p class="wellhub-q-dest">a partir de 2027</p>
+      <div class="caixa-planos">
+        <div class="col">
+          <div class="pl gratis"><span class="nm">Digital</span><span class="vl">Sem custo</span></div>
+          <div class="pl"><span class="nm">Start</span><span class="vl">R$ 23,88</span></div>
+          <div class="pl"><span class="nm">Basic</span><span class="vl">R$ 35,00</span></div>
+          <div class="pl"><span class="nm">Basic+</span><span class="vl">R$ 78,94</span></div>
+          <div class="pl"><span class="nm">Silver</span><span class="vl">R$ 122,94</span></div>
+          <div class="pl"><span class="nm">Silver+</span><span class="vl">R$ 172,94</span></div>
+        </div>
+        <div class="col">
+          <div class="pl"><span class="nm">Gold</span><span class="vl">R$ 292,94</span></div>
+          <div class="pl"><span class="nm">Gold+</span><span class="vl">R$ 432,94</span></div>
+          <div class="pl"><span class="nm">Platinum</span><span class="vl">R$ 572,94</span></div>
+          <div class="pl"><span class="nm">Diamond</span><span class="vl">R$ 712,94</span></div>
+          <div class="pl"><span class="nm">Diamond+</span><span class="vl">R$ 812,94</span></div>
+        </div>
       </div>
     </div>
   </div>
