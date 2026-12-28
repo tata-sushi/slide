@@ -154,6 +154,14 @@
   .comunicado .caixa-planos .nm{font-weight:500;color:var(--com-sub);}
   .comunicado .caixa-planos .vl{font-weight:800;color:var(--com-sub);white-space:nowrap;font-variant-numeric:tabular-nums;}
   .comunicado .caixa-planos .pl.gratis .vl{color:var(--com-sub);}
+  /* ---- Aviso em texto (mesmo padrão do Wellhub 1×1): título, destaque e texto em caixas com borda ---- */
+  .comunicado.aviso-q .corpo{padding:300px 84px 60px;}
+  .comunicado .aviso-q-sub{font-family:var(--fonte-texto);font-weight:800;color:var(--verde);font-size:36px;
+    line-height:1.15;margin-top:12px;}
+  .comunicado .aviso-q-txt{display:flex;flex-direction:column;gap:20px;width:100%;margin-top:34px;}
+  .comunicado .aviso-q-txt p{background:#f7fcf8;border:2px solid var(--verde);border-radius:24px;padding:24px 34px;
+    font-family:var(--fonte-texto);font-size:29px;line-height:1.38;color:var(--com-sub);text-align:center;}
+  .comunicado .aviso-q-txt p b{font-weight:800;color:#103016;}
   .comunicado .wellhub-q-rodape{font-family:var(--fonte-texto);font-size:25px;font-weight:500;color:var(--com-sub);margin-top:28px;}
 </style>
 </head>
@@ -181,6 +189,25 @@
   </div>
 </div>
 -->
+
+<!-- COMUNICADO — Escala 5x2: fim da folga de aniversário (padrão do Wellhub 1×1) -->
+<div class="post comunicado wellhub-q aviso-q">
+  <div class="logo-topo">
+    <img src="img/logo-tata-escuro.png?v=1" alt="Tatá Sushi">
+  </div>
+  <div class="corpo">
+    <div class="bloco-c">
+      <span class="pilula">Comunicado</span>
+      <h1 class="wellhub-q-tit">Escala 5x2</h1>
+      <p class="aviso-q-sub">Folga de aniversário</p>
+      <div class="aviso-q-txt">
+        <p>Com a implantação da escala 5x2, passamos a contar com <b>duas folgas semanais</b>, proporcionando mais tempo para descanso, lazer e momentos pessoais.</p>
+        <p>Diante dessa mudança e dos ajustes necessários na organização das escalas, infelizmente, <b>não conseguiremos manter o benefício da folga de aniversário</b>.</p>
+      </div>
+      <p class="wellhub-q-rodape">Em caso de dúvidas, fale com o RH.</p>
+    </div>
+  </div>
+</div>
 
 <!-- COMUNICADO — Wellhub: valores mensais por plano a partir de 2027 (versão 1×1 do comunicado 28 A4)
      Para alterar um valor, edite a linha <div class="pl"> correspondente (coluna esquerda: 6 planos; direita: 5). -->
