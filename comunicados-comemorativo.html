@@ -136,11 +136,58 @@
   .confra .card-confra .end{font-family:var(--fonte-texto);font-size:19px;line-height:1.25;color:var(--com-sub);margin-top:3px;}
   .confra .faixa-confra{width:100%;margin-top:28px;background:var(--verde);color:#fff;border-radius:22px;
     font-family:var(--fonte-texto);font-weight:900;font-size:38px;letter-spacing:.5px;padding:22px 20px;}
+  /* =========================================================
+     A4 HORIZONTAL (paisagem) — 2000×1414 (proporção 297×210), mesmo padrão do Natal 1×1
+     No PDF sai em folha A4 deitada (página nomeada "paisagem").
+     ========================================================= */
+  .post.a4h{width:2000px;height:1414px;border:none;padding:0;background:#fff;}
+  .post.a4h::before{content:"";position:absolute;inset:16px;border:4px solid var(--verde);border-radius:60px;
+    background:#eef8f0;pointer-events:none;z-index:0;}
+  .a4h .enfeites{position:absolute;inset:0;pointer-events:none;z-index:1;}
+  .a4h .enfeites svg{position:absolute;display:block;}
+  .comunicado.a4h .logo-topo{top:96px;width:150px;}
+  .comunicado.a4h .corpo{padding:540px 160px 120px;justify-content:flex-start;}
+  .a4h .camera{width:150px;color:var(--verde);margin:0 auto;}
+  .a4h .camera svg{width:100%;height:auto;display:block;}
+  .a4h .titulo-mural{font-family:var(--fonte-marca);color:#103016;font-size:215px;line-height:.95;margin-top:24px;}
+  @media print{
+    @page paisagem{size:A4 landscape;margin:0;}
+    .post.a4h{page:paisagem;zoom:0.5613;}
+  }
 </style>
 </head>
 <body>
 <button type="button" class="btn-imprimir" onclick="window.print()" title="Imprimir ou salvar em PDF">🖨️ Imprimir / PDF</button>
 <p class="dica">Para o Instagram: abra em tela cheia e tire um print (1080×1080px), ou use 🖨️ para salvar em PDF quadrado.</p>
+
+<!-- ============================================================
+     MURAL DE FOTOS — A4 HORIZONTAL (2000×1414), padrão do Natal 1×1
+     ============================================================ -->
+<div class="post comunicado a4h">
+  <div class="enfeites" aria-hidden="true">
+    <svg style="top:300px;left:140px;width:230px;height:270px;transform:rotate(-9deg);" viewBox="0 0 230 270"><rect x="6" y="6" width="218" height="258" rx="10" fill="#fff" stroke="#4caf52" stroke-width="5"/><rect x="26" y="26" width="178" height="168" rx="6" fill="#d9efdd"/><circle cx="80" cy="80" r="18" fill="#e8b923"/><path d="M26 194 L86 120 L126 160 L156 132 L204 194 Z" fill="#4caf52"/></svg>
+    <svg style="top:990px;left:200px;width:230px;height:270px;transform:rotate(7deg);" viewBox="0 0 230 270"><rect x="6" y="6" width="218" height="258" rx="10" fill="#fff" stroke="#4caf52" stroke-width="5"/><rect x="26" y="26" width="178" height="168" rx="6" fill="#d9efdd"/><circle cx="80" cy="80" r="18" fill="#e8b923"/><path d="M26 194 L86 120 L126 160 L156 132 L204 194 Z" fill="#4caf52"/></svg>
+    <svg style="top:310px;right:140px;width:230px;height:270px;transform:rotate(8deg);" viewBox="0 0 230 270"><rect x="6" y="6" width="218" height="258" rx="10" fill="#fff" stroke="#4caf52" stroke-width="5"/><rect x="26" y="26" width="178" height="168" rx="6" fill="#d9efdd"/><circle cx="80" cy="80" r="18" fill="#e8b923"/><path d="M26 194 L86 120 L126 160 L156 132 L204 194 Z" fill="#4caf52"/></svg>
+    <svg style="top:1000px;right:200px;width:230px;height:270px;transform:rotate(-7deg);" viewBox="0 0 230 270"><rect x="6" y="6" width="218" height="258" rx="10" fill="#fff" stroke="#4caf52" stroke-width="5"/><rect x="26" y="26" width="178" height="168" rx="6" fill="#d9efdd"/><circle cx="80" cy="80" r="18" fill="#e8b923"/><path d="M26 194 L86 120 L126 160 L156 132 L204 194 Z" fill="#4caf52"/></svg>
+    <svg style="top:160px;left:120px;width:70px;height:70px;" viewBox="0 0 100 100"><path d="M50 0 C54 36 64 46 100 50 C64 54 54 64 50 100 C46 64 36 54 0 50 C36 46 46 36 50 0Z" fill="#e8b923"/></svg>
+    <svg style="top:250px;left:520px;width:40px;height:40px;" viewBox="0 0 100 100"><path d="M50 0 C54 36 64 46 100 50 C64 54 54 64 50 100 C46 64 36 54 0 50 C36 46 46 36 50 0Z" fill="#4caf52"/></svg>
+    <svg style="top:170px;right:120px;width:60px;height:60px;" viewBox="0 0 100 100"><path d="M50 0 C54 36 64 46 100 50 C64 54 54 64 50 100 C46 64 36 54 0 50 C36 46 46 36 50 0Z" fill="#4caf52"/></svg>
+    <svg style="top:260px;right:520px;width:44px;height:44px;" viewBox="0 0 100 100"><path d="M50 0 C54 36 64 46 100 50 C64 54 54 64 50 100 C46 64 36 54 0 50 C36 46 46 36 50 0Z" fill="#e8b923"/></svg>
+    <svg style="top:1200px;left:620px;width:50px;height:50px;" viewBox="0 0 100 100"><path d="M50 0 C54 36 64 46 100 50 C64 54 54 64 50 100 C46 64 36 54 0 50 C36 46 46 36 50 0Z" fill="#e8b923"/></svg>
+    <svg style="top:1190px;right:620px;width:50px;height:50px;" viewBox="0 0 100 100"><path d="M50 0 C54 36 64 46 100 50 C64 54 54 64 50 100 C46 64 36 54 0 50 C36 46 46 36 50 0Z" fill="#e8b923"/></svg>
+  </div>
+
+  <div class="logo-topo">
+    <img src="img/logo-tata-escuro.png?v=1" alt="Tatá Sushi">
+  </div>
+
+  <div class="corpo">
+    <div class="bloco-c">
+      <div class="camera" aria-hidden="true"><svg viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"><path d="M8 22 H28 L36 10 H64 L72 22 H92 V72 H8 Z"/><circle cx="50" cy="45" r="16"/></svg></div>
+      <h1 class="titulo-mural">Mural de Fotos</h1>
+    </div>
+  </div>
+</div>
 
 <!-- ============================================================
      CONFRATERNIZAÇÃO DE FINAL DE ANO 1×1 — 26/12, 12h, Tatu Bola
